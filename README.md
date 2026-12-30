@@ -53,7 +53,7 @@ java -cp ".;lib/mysql-connector-j-9.7.0.jar" server/QuizServer
 
 The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
 
-## Contributers
+## Contributors
 
-**MOYANSH PANWAR**
-**AYUSH RAWAT**
+**MOYANSH PANWAR - Score section**  
+**AYUSH RAWAT - Question section**
